@@ -1,0 +1,6 @@
+streamlit
+langchain-groq
+requests
+feedparser
+talipp
+python-dotenv
